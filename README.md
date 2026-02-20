@@ -1,133 +1,60 @@
-# GitHub Pédagogique
+# 🎓 GitHub Pédagogique
 
-Support de cours progressif et participatif sur GitHub pour les élèves de Bac Pro CIEL, BTS CIEL et BTS SIO.
+> Support de cours progressif et participatif pour apprendre GitHub et le déploiement web.
 
-## 🎯 Objectif
+## 📖 Description
 
-Ce projet est un support de cours interactif qui permet aux élèves d'apprendre :
-- Les bases de Git et GitHub
-- Les commandes Git essentielles
-- Comment pousser un projet sur GitHub
-- Comment déployer un site sur Netlify
+**GitHub Pédagogique** est un site web interactif conçu pour les élèves de Bac Pro CIEL, BTS CIEL et BTS SIO de La Salle Saint-Nicolas. Il accompagne pas à pas la découverte et la maîtrise de GitHub à travers :
 
-## 🚀 Installation
+- 📚 **Cours progressif** — Un parcours structuré adapté à tous les niveaux
+- ✍️ **Exercices pratiques** — Des exercices intégrés pour mettre en pratique
+- ✅ **QCM final** — 20 questions pour valider les connaissances
+- 💾 **Sauvegarde automatique** — Les réponses sont enregistrées dans le navigateur
 
-### Prérequis
+## 🚀 Lien Netlify (site en ligne)
 
-- Node.js 18+ installé sur votre machine
-- Git installé
-- Un compte GitHub
-- Un compte Netlify (gratuit)
-
-### Installation locale
-
-1. **Cloner le projet**
-```bash
-git clone https://github.com/votre-nom/github-pedagogique.git
-cd github-pedagogique
-```
-
-2. **Installer les dépendances**
-```bash
-npm install
-```
-
-3. **Lancer le serveur de développement**
-```bash
-npm run dev
-```
-
-Le site sera accessible sur `http://localhost:4321`
-
-## 📦 Déploiement sur Netlify
-
-### Méthode 1 : Via l'interface Netlify (recommandée)
-
-1. Créez un compte sur [netlify.com](https://www.netlify.com)
-2. Connectez-vous avec votre compte GitHub
-3. Cliquez sur "Add new site" → "Import an existing project"
-4. Sélectionnez ce dépôt GitHub
-5. Configurez le build :
-   - **Build command** : `npm run build`
-   - **Publish directory** : `dist`
-6. Cliquez sur "Deploy site"
-
-### Méthode 2 : Via la ligne de commande
-
-```bash
-# Installer Netlify CLI
-npm install -g netlify-cli
-
-# Se connecter à Netlify
-netlify login
-
-# Déployer
-netlify deploy --prod
-```
-
-## 📚 Structure du projet
-
-```
-github-pedagogique/
-├── src/
-│   ├── layouts/
-│   │   └── Layout.astro          # Layout principal
-│   ├── pages/
-│   │   ├── index.astro           # Page d'accueil
-│   │   ├── cours.astro           # Page de cours
-│   │   └── qcm.astro             # QCM final
-│   └── styles/
-│       └── global.css            # Styles globaux
-├── public/
-│   └── images/                   # Images du site
-├── astro.config.mjs              # Configuration Astro
-├── tailwind.config.mjs           # Configuration Tailwind
-├── package.json                  # Dépendances
-└── README.md                     # Ce fichier
-```
-
-## ✨ Fonctionnalités
-
-- ✅ Cours progressif sur GitHub
-- ✅ Exercices pratiques intégrés
-- ✅ QCM de 20 questions
-- ✅ Sauvegarde automatique des réponses (localStorage)
-- ✅ Possibilité de reprendre où on s'est arrêté
-- ✅ Envoi des résultats par email
-- ✅ Design responsive
-- ✅ Déploiement automatique sur Netlify
-
-## 🎓 Utilisation pédagogique
-
-Ce support de cours est conçu pour :
-1. Être suivi de manière autonome par les élèves
-2. Permettre aux élèves de pratiquer sur le projet lui-même
-3. Valider les connaissances via le QCM final
-
-Les élèves peuvent envoyer leurs résultats du QCM à leur enseignant à l'adresse : **mormin@st-nicolas.fr**
+👉 [Voir le site déployé sur Netlify](https://github-mormin.netlify.app)
 
 ## 🛠️ Technologies utilisées
 
-- [Astro](https://astro.build) - Framework web moderne
-- [Tailwind CSS](https://tailwindcss.com) - Framework CSS
-- [Netlify](https://netlify.com) - Hébergement et déploiement
+| Technologie | Rôle |
+|---|---|
+| [Astro](https://astro.build/) | Framework web statique |
+| [TailwindCSS](https://tailwindcss.com/) | Framework CSS utilitaire |
+| [Netlify](https://www.netlify.com/) | Hébergement et déploiement automatique |
+| Git / GitHub | Gestion de version et dépôt distant |
 
-## 📝 Licence
+## 📦 Installation locale
 
-© 2026 Eric MORMIN — Tous droits réservés
+```bash
+# Cloner le dépôt
+git clone https://github.com/suw12k/GITHUB-MORMIN.git
 
-Édité par [EKM Conseils](https://www.ekmconseils.eu)
+# Aller dans le dossier
+cd GITHUB-MORMIN
 
-Ressource pédagogique réalisée pour La Salle Saint-Nicolas, Issy-les-Moulineaux
+# Installer les dépendances
+npm install
 
-Bac Pro CIEL, BTS CIEL, BTS SIO
+# Lancer le serveur de développement
+npm run dev
+```
 
-## 👨‍🏫 Auteur
+Le site sera accessible sur [http://localhost:4321](http://localhost:4321).
 
-**Eric MORMIN**  
-Email : mormin@st-nicolas.fr  
-Site : [www.ekmconseils.eu](https://www.ekmconseils.eu)
+## 🏗️ Structure du projet
 
----
+```
+src/
+├── pages/
+│   ├── index.astro      # Page d'accueil
+│   ├── cours.astro      # Cours progressif
+│   ├── exercices.astro  # Exercices pratiques
+│   └── qcm.astro        # QCM final
+├── layouts/             # Mise en page globale
+└── styles/              # Styles CSS globaux
+```
 
-Version 1.0.0
+## 👨‍🎓 Auteur
+
+**Chomel Laszlo** — Bac Pro CIEL, La Salle Saint-Nicolas
